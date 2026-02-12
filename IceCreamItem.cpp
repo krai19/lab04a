@@ -11,7 +11,7 @@
 
 using namespace std;
 
-IceCreamItem::IceCreamItem(std::string size){
+IceCreamItem::IceCreamItem(std::string size) : size(size){
 	if (size == "small"){
 		price = 3.00;
 	}
